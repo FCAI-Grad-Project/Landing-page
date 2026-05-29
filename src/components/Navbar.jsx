@@ -1,3 +1,5 @@
+import logo from '/assets/logo.svg?url'
+
 export default function Navbar() {
   const scrollTo = (id) => (e) => {
     e.preventDefault()
@@ -7,9 +9,7 @@ export default function Navbar() {
   return (
     <nav className="fixed top-0 left-0 right-0 z-[100] flex items-center justify-between px-8 md:px-20 h-16 bg-white/90 backdrop-blur-md border-b border-neutral-100">
       <div className="flex items-center gap-2">
-        <div className="w-9 h-9 rounded-xl bg-[#74b816] text-white flex items-center justify-center font-bold text-sm tracking-tight">
-          FB
-        </div>
+        <img src={logo} alt="FitBite logo" className="w-9 h-9" />
         <span className="text-xl font-bold text-[#65a30d]">FitBite</span>
       </div>
 

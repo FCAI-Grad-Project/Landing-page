@@ -1,3 +1,7 @@
+import logo from '/assets/logo.svg?url'
+import googlePlayBadge from '/assets/google-play-badge.svg?url'
+import appStoreBadge from '/assets/app-store-badge.svg?url'
+
 export default function CTASection() {
   return (
     <section className="section bg-[#f7fee7]" id="download" style={{ justifyContent: 'space-between', paddingBottom: '28px' }}>
@@ -12,16 +16,13 @@ export default function CTASection() {
           <p className="text-neutral-500 text-lg max-w-xl mx-auto leading-relaxed mb-9">
             Join thousands of users building healthier habits with FitBite.
           </p>
-          <div className="flex flex-wrap justify-center gap-4">
-            <button className="bg-[#74b816] hover:bg-[#65a30d] transition text-white px-8 py-4 rounded-2xl font-bold shadow-lg shadow-lime-200 cursor-pointer">
-              Download Now
-            </button>
-            <button className="bg-white border border-neutral-200 hover:border-[#74b816] px-8 py-4 rounded-2xl font-bold transition cursor-pointer">
-              Google Play
-            </button>
-            <button className="bg-white border border-neutral-200 hover:border-[#74b816] px-8 py-4 rounded-2xl font-bold transition cursor-pointer">
-              App Store
-            </button>
+          <div className="flex flex-wrap justify-center items-center gap-4">
+            <a href="#" className="transition hover:opacity-85">
+              <img src={googlePlayBadge} alt="Get it on Google Play" className="h-[50px]" />
+            </a>
+            <a href="#" className="transition hover:opacity-85">
+              <img src={appStoreBadge} alt="Download on the App Store" className="h-[50px]" />
+            </a>
           </div>
         </div>
       </div>
@@ -31,29 +32,14 @@ export default function CTASection() {
         <div className="grid md:grid-cols-4 gap-10 mb-5">
           <div>
             <div className="flex items-center gap-2 mb-3">
-              <div className="w-9 h-9 rounded-xl bg-[#74b816] text-white flex items-center justify-center font-bold text-sm">FB</div>
+              <img src={logo} alt="FitBite logo" className="w-9 h-9" />
               <span className="text-lg font-bold text-[#65a30d]">FitBite</span>
             </div>
             <p className="text-neutral-500 text-sm leading-relaxed">Your partner in healthy eating and better living.</p>
           </div>
-
-          {[
-            ['Product',  ['Features','How It Works','Benefits','Download']],
-            ['Support',  ['Help Center','Privacy Policy','Terms of Use','Contact Us']],
-            ['Company',  ['About Us','Blog','Careers']],
-          ].map(([group, items]) => (
-            <div key={group}>
-              <h4 className="font-bold text-base mb-3">{group}</h4>
-              <div className="space-y-2 text-neutral-500 text-sm">
-                {items.map(item => (
-                  <p key={item} className="hover:text-black cursor-pointer transition">{item}</p>
-                ))}
-              </div>
-            </div>
-          ))}
         </div>
 
-        <p className="text-center text-neutral-400 text-xs">© 2024 FitBite. All rights reserved.</p>
+        <p className="text-center text-neutral-400 text-xs">© 2026 FitBite. All rights reserved.</p>
       </footer>
     </section>
   )

@@ -1,3 +1,6 @@
+import googlePlayBadge from '/assets/google-play-badge.svg?url'
+import appStoreBadge from '/assets/app-store-badge.svg?url'
+
 function PhoneMockup() {
   return (
     <div className="relative flex justify-center">
@@ -18,7 +21,7 @@ function PhoneMockup() {
 
           {/* stats */}
           <div className="grid grid-cols-4 gap-1.5">
-            {[['1200','Calories'],['80g','Protein'],['45g','Carbs'],['30g','Fats']].map(([v, l]) => (
+            {[['1200', 'Calories'], ['80g', 'Protein'], ['45g', 'Carbs'], ['30g', 'Fats']].map(([v, l]) => (
               <div key={l} className="bg-[#f7fee7] rounded-xl p-2 text-center">
                 <p className="font-bold text-xs">{v}</p>
                 <p className="text-[9px] text-neutral-400 mt-0.5">{l}</p>
@@ -32,8 +35,8 @@ function PhoneMockup() {
               <p className="font-semibold text-xs">Recommended</p>
               <p className="text-xs text-neutral-400">See all</p>
             </div>
-            {[['Quinoa Salad','400 Cal • 25 min','from-lime-300 to-green-500'],
-              ['Avocado Toast','320 Cal • 15 min','from-yellow-300 to-orange-400']].map(([name, meta, grad]) => (
+            {[['Quinoa Salad', '400 Cal • 25 min', 'from-lime-300 to-green-500'],
+            ['Avocado Toast', '320 Cal • 15 min', 'from-yellow-300 to-orange-400']].map(([name, meta, grad]) => (
               <div key={name} className="bg-neutral-50 rounded-2xl p-2.5 flex gap-3 items-center">
                 <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${grad} flex-shrink-0`} />
                 <div>
@@ -46,7 +49,7 @@ function PhoneMockup() {
 
           {/* quick actions */}
           <div className="grid grid-cols-4 gap-2">
-            {['Meal','Recipes','Track','Progress'].map(item => (
+            {['Meal', 'Recipes', 'Track', 'Progress'].map(item => (
               <div key={item} className="bg-[#f7fee7] rounded-xl py-2.5 text-center text-[10px] font-semibold text-[#65a30d]">
                 {item}
               </div>
@@ -77,20 +80,18 @@ export default function HeroSection() {
             <button className="bg-[#74b816] text-white px-7 py-4 rounded-2xl font-semibold shadow-lg shadow-lime-100 hover:bg-[#65a30d] hover:scale-[1.02] transition cursor-pointer">
               Download Now
             </button>
-            <button className="border border-neutral-300 bg-white px-7 py-4 rounded-2xl font-semibold hover:bg-neutral-50 transition cursor-pointer">
+            <a className="border border-neutral-300 bg-white px-7 py-4 rounded-2xl font-semibold hover:bg-neutral-50 transition cursor-pointer" href='#features'>
               Explore Features
-            </button>
+            </a>
           </div>
 
-          <div className="flex flex-wrap gap-4 pt-1">
-            <div className="border border-neutral-200 rounded-2xl px-5 py-3 bg-white shadow-sm cursor-pointer hover:border-[#74b816] transition">
-              <p className="text-[10px] text-neutral-400 uppercase tracking-wide">Get it on</p>
-              <p className="font-bold text-sm">Google Play</p>
-            </div>
-            <div className="border border-neutral-200 rounded-2xl px-5 py-3 bg-white shadow-sm cursor-pointer hover:border-[#74b816] transition">
-              <p className="text-[10px] text-neutral-400 uppercase tracking-wide">Download on the</p>
-              <p className="font-bold text-sm">App Store</p>
-            </div>
+          <div className="flex flex-wrap items-center gap-4 pt-1">
+            <a href="#" className="transition hover:opacity-85">
+              <img src={googlePlayBadge} alt="Get it on Google Play" className="h-[50px]" />
+            </a>
+            <a href="#" className="transition hover:opacity-85">
+              <img src={appStoreBadge} alt="Download on the App Store" className="h-[50px]" />
+            </a>
           </div>
         </div>
 
