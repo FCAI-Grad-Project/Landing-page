@@ -62,22 +62,22 @@ export default function FeaturesSection() {
   return (
     <section className="section bg-[#fbfdf8] justify-center" id="features">
       <div className="w-full max-w-7xl mx-auto px-8 md:px-20">
-        <div className="text-center mb-14">
-          <p className="text-[#74b816] font-bold text-5xl mb-3">Features</p>
-          <p className="text-neutral-500 text-lg">Everything you need for a healthier you.</p>
+        <div className="text-center mb-8 md:mb-14">
+          <p className="text-[#74b816] font-bold text-3xl md:text-5xl mb-2">Features</p>
+          <p className="text-neutral-500 text-base md:text-lg">Everything you need for a healthier you.</p>
         </div>
 
-        <div className="grid md:grid-cols-3 lg:grid-cols-5 gap-6">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-6">
           {features.map(({ name, desc, icon }) => (
             <div
               key={name}
-              className="bg-white rounded-[2rem] p-7 border border-neutral-100 shadow-sm hover:shadow-xl transition-shadow duration-300 flex flex-col"
+              className="bg-white rounded-[1.5rem] md:rounded-[2rem] p-5 md:p-7 border border-neutral-100 shadow-sm hover:shadow-xl transition-shadow duration-300 flex flex-col"
             >
-              <div className="w-14 h-14 rounded-2xl bg-[#f7fee7] flex items-center justify-center mb-5">
+              <div className="w-11 h-11 md:w-14 md:h-14 rounded-2xl bg-[#f7fee7] flex items-center justify-center mb-4 md:mb-5">
                 {icon}
               </div>
-              <h3 className="font-bold text-base mb-2">{name}</h3>
-              <p className="text-neutral-500 text-sm leading-relaxed">{desc}</p>
+              <h3 className="font-bold text-sm md:text-base mb-1.5">{name}</h3>
+              <p className="text-neutral-500 text-xs md:text-sm leading-relaxed">{desc}</p>
             </div>
           ))}
         </div>

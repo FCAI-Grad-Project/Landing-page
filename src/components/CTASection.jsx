@@ -8,12 +8,12 @@ export default function CTASection() {
 
       {/* CTA card */}
       <div className="flex-1 flex items-center justify-center px-8 md:px-20 py-6">
-        <div className="bg-white rounded-[3rem] px-12 py-10 max-w-4xl w-full text-center shadow-2xl border border-lime-100">
-          <h2 className="text-4xl md:text-5xl font-black leading-tight mb-5 text-[#111]">
+        <div className="bg-white rounded-[2rem] md:rounded-[3rem] px-6 py-8 md:px-12 md:py-10 max-w-4xl w-full text-center shadow-2xl border border-lime-100">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-black leading-tight mb-4 md:mb-5 text-[#111]">
             Ready to Transform<br />
             <span className="text-[#74b816]">Your Health?</span>
           </h2>
-          <p className="text-neutral-500 text-lg max-w-xl mx-auto leading-relaxed mb-9">
+          <p className="text-neutral-500 text-base md:text-lg max-w-xl mx-auto leading-relaxed mb-7 md:mb-9">
             Join thousands of users building healthier habits with FitBite.
           </p>
           <div className="flex flex-wrap justify-center items-center gap-4">
