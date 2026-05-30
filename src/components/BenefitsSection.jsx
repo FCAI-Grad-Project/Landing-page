@@ -1,10 +1,10 @@
-import { HeartPulse, Zap, BriefcaseMedical, HandHeart } from 'lucide-react'
+import { HeartPulse, Zap, WeightTilde, HandHeart } from 'lucide-react'
 
 const benefits = [
-  { name: 'Better Health',      desc: 'Eat right and improve your overall well-being.',  Icon: HeartPulse },
-  { name: 'More Energy',        desc: 'Nutritious meals to fuel your day.',              Icon: Zap },
-  { name: 'Weight Management',  desc: 'Stay on track with smart meal planning.',         Icon: BriefcaseMedical },
-  { name: 'Healthy Habits',     desc: 'Build sustainable habits that last a lifetime.',  Icon: HandHeart },
+  { name: 'Better Health', desc: 'Eat right and improve your overall well-being.', Icon: HeartPulse },
+  { name: 'More Energy', desc: 'Nutritious meals to fuel your day.', Icon: Zap },
+  { name: 'Weight Management', desc: 'Stay on track with smart meal planning.', Icon: WeightTilde },
+  { name: 'Healthy Habits', desc: 'Build sustainable habits that last a lifetime.', Icon: HandHeart },
 ]
 
 export default function BenefitsSection() {
