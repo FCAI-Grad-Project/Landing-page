@@ -3,7 +3,6 @@ export default function IPhoneMockup({
   alt = 'App screen',
   width = 260,
   screenHeight = 480,
-  rotate = 0,
   className = '',
 }) {
   const pad = Math.round(width * 0.04)
@@ -22,10 +21,7 @@ export default function IPhoneMockup({
   }
 
   return (
-    <div
-      className={`relative inline-block ${className}`}
-      style={{ transform: `rotate(${rotate}deg)` }}
-    >
+    <div className={`relative inline-block ${className}`}>
       <div
         className="relative bg-[#1c1c1e] shadow-2xl"
         style={{ width: `${width}px`, borderRadius: `${outerR}px`, padding: `${pad}px` }}

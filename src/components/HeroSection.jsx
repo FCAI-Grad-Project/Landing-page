@@ -1,10 +1,17 @@
 import googlePlayBadge from '/assets/google-play-badge.svg?url'
 import appStoreBadge from '/assets/app-store-badge.svg?url'
 import IPhoneMockup from './IPhoneMockup'
+import { Leaf } from 'lucide-react'
 
-// Export your Figma home screen as PNG and place it at assets/screens/home.png
-// then replace `undefined` with: import homeScreen from '/assets/screens/home.png?url'
-const homeScreen = '/assets/screens/Onboarding_screen1.svg?url'
+const homeScreen = '/assets/screens/Onboarding_screen1.svg'
+
+const leaves = [
+  { top: '6%',  right: '8%',  left: 'auto', bottom: 'auto', size: 42, delay: '0s',    rotate: '30deg',  color: 'text-lime-400' },
+  { top: '28%', right: '2%',  left: 'auto', bottom: 'auto', size: 26, delay: '2s',    rotate: '-20deg', color: 'text-lime-300' },
+  { top: 'auto',right: '12%', left: 'auto', bottom: '18%',  size: 32, delay: '1s',    rotate: '50deg',  color: 'text-lime-500' },
+  { top: '18%', right: 'auto',left: '4%',   bottom: 'auto', size: 36, delay: '1.5s',  rotate: '-35deg', color: 'text-lime-400' },
+  { top: 'auto',right: 'auto',left: '2%',   bottom: '28%',  size: 22, delay: '3s',    rotate: '15deg',  color: 'text-lime-300' },
+]
 
 export default function HeroSection() {
   return (
@@ -40,9 +47,31 @@ export default function HeroSection() {
           </div>
         </div>
 
-        <div className="hidden lg:flex relative justify-center">
+        {/* phone + leaves */}
+        <div className="hidden lg:flex relative justify-center items-center">
           <div className="absolute w-[500px] h-[500px] rounded-full bg-[#d9f99d]/40 blur-3xl" />
-          <IPhoneMockup src={homeScreen} alt="FitBite home screen" width={290} screenHeight={500} rotate={6} />
+
+          {/* Floating leaves */}
+          {leaves.map(({ top, right, left, bottom, size, delay, rotate, color }, i) => (
+            <div
+              key={i}
+              className="absolute"
+              style={{ top, right, left, bottom, transform: `rotate(${rotate})` }}
+            >
+              <Leaf
+                size={size}
+                className={`${color} animate-float`}
+                style={{ animationDelay: delay }}
+              />
+            </div>
+          ))}
+
+          {/* Phone: outer div floats, inner div rotates + hover */}
+          <div className="animate-float relative z-10" style={{ animationDelay: '0.5s' }}>
+            <div className="rotate-6 hover:rotate-0 transition-all duration-500 hover:scale-105 cursor-default">
+              <IPhoneMockup src={homeScreen} alt="FitBite home screen" width={290} screenHeight={500} />
+            </div>
+          </div>
         </div>
       </div>
     </section>
