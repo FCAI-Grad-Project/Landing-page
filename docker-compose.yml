@@ -1,0 +1,14 @@
+services:
+  landing-page:
+    build: .
+    container_name: landing-page
+    ports: 
+     - "4173:4173"
+    restart: unless-stopped
+    networks:
+      - project
+
+networks:
+  project:
+    external: true
+    name: grad-project
