@@ -6,14 +6,19 @@ import { Leaf } from 'lucide-react'
 const homeScreen = '/assets/screens/Onboarding_screen1.svg'
 
 const leaves = [
-  { top: '6%',  right: '8%',  left: 'auto', bottom: 'auto', size: 42, delay: '0s',    rotate: '30deg',  color: 'text-lime-400' },
-  { top: '28%', right: '2%',  left: 'auto', bottom: 'auto', size: 26, delay: '2s',    rotate: '-20deg', color: 'text-lime-300' },
-  { top: 'auto',right: '12%', left: 'auto', bottom: '18%',  size: 32, delay: '1s',    rotate: '50deg',  color: 'text-lime-500' },
-  { top: '18%', right: 'auto',left: '4%',   bottom: 'auto', size: 36, delay: '1.5s',  rotate: '-35deg', color: 'text-lime-400' },
-  { top: 'auto',right: 'auto',left: '2%',   bottom: '28%',  size: 22, delay: '3s',    rotate: '15deg',  color: 'text-lime-300' },
+  { top: '6%', right: '8%', left: 'auto', bottom: 'auto', size: 42, delay: '0s', rotate: '30deg', color: 'text-lime-400' },
+  { top: '28%', right: '2%', left: 'auto', bottom: 'auto', size: 26, delay: '2s', rotate: '-20deg', color: 'text-lime-300' },
+  { top: 'auto', right: '12%', left: 'auto', bottom: '18%', size: 32, delay: '1s', rotate: '50deg', color: 'text-lime-500' },
+  { top: '18%', right: 'auto', left: '4%', bottom: 'auto', size: 36, delay: '1.5s', rotate: '-35deg', color: 'text-lime-400' },
+  { top: 'auto', right: 'auto', left: '2%', bottom: '28%', size: 22, delay: '3s', rotate: '15deg', color: 'text-lime-300' },
 ]
 
 export default function HeroSection() {
+  const scrollTo = (id) => (e) => {
+    e.preventDefault()
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
+  }
+
   return (
     <section className="section bg-white items-center justify-center" id="hero">
       <div className="grid lg:grid-cols-2 gap-14 items-center px-8 md:px-20 w-full max-w-7xl mx-auto">
@@ -32,7 +37,7 @@ export default function HeroSection() {
             <button className="bg-[#74b816] text-white px-6 py-3.5 rounded-2xl font-semibold shadow-lg shadow-lime-100 hover:bg-[#65a30d] hover:scale-[1.02] transition cursor-pointer">
               Download Now
             </button>
-            <a className="border border-neutral-300 bg-white px-6 py-3.5 rounded-2xl font-semibold hover:bg-neutral-50 transition cursor-pointer" href='#features'>
+            <a className="border border-neutral-300 bg-white px-6 py-3.5 rounded-2xl font-semibold hover:bg-neutral-50 transition cursor-pointer" href='#features' onClick={scrollTo('features')}>
               Explore Features
             </a>
           </div>

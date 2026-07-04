@@ -1,19 +1,17 @@
 import IPhoneMockup from './IPhoneMockup'
 
-// Export each Figma screen as PNG into assets/screens/ and replace `undefined` with:
-// import mealPlanScreen from '/assets/screens/meal-plan.png?url'
-const mealPlanScreen  = undefined
+const mealPlanScreen = undefined
 const nutritionScreen = undefined
-const trackFoodScreen = undefined
-const progressScreen  = undefined
-const recipesScreen   = undefined
+const trackFoodScreen = "/assets/screens/trackmeals.png"
+const progressScreen = undefined
+const recipesScreen = undefined
 
 const screens = [
-  { label: 'Meal Plan',  src: mealPlanScreen  },
-  { label: 'Nutrition',  src: nutritionScreen },
+  { label: 'Meal Plan', src: mealPlanScreen },
+  { label: 'Nutrition', src: nutritionScreen },
   { label: 'Track Food', src: trackFoodScreen },
-  { label: 'Progress',   src: progressScreen  },
-  { label: 'Recipes',    src: recipesScreen   },
+  { label: 'Progress', src: progressScreen },
+  { label: 'Recipes', src: recipesScreen },
 ]
 
 export default function EverythingSection() {

@@ -13,10 +13,10 @@ export default function App() {
       <Navbar />
       <ScrollDots />
       <HeroSection />
+      <EverythingSection />
       <FeaturesSection />
       <HowItWorksSection />
       <BenefitsSection />
-      <EverythingSection />
       <CTASection />
     </>
   )

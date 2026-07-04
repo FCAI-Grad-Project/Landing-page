@@ -1,12 +1,12 @@
 import { useState, useEffect } from 'react'
 
 const sections = [
-  { id: 'hero',         label: 'Home'         },
-  { id: 'features',    label: 'Features'     },
-  { id: 'how-it-works',label: 'How It Works' },
-  { id: 'benefits',    label: 'Benefits'     },
-  { id: 'everything',  label: 'Everything'   },
-  { id: 'download',    label: 'Download'     },
+  { id: 'hero', label: 'Home' },
+  { id: 'everything', label: 'Everything' },
+  { id: 'features', label: 'Features' },
+  { id: 'how-it-works', label: 'How It Works' },
+  { id: 'benefits', label: 'Benefits' },
+  { id: 'download', label: 'Download' },
 ]
 
 export default function ScrollDots() {
