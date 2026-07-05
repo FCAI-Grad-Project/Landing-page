@@ -1,6 +1,6 @@
 import IPhoneMockup from './IPhoneMockup'
 
-const mealPlanScreen = undefined
+const mealPlanScreen = "/assets/screens/meal-plan.png"
 const nutritionScreen = undefined
 const trackFoodScreen = "/assets/screens/trackmeals.png"
 const progressScreen = undefined
